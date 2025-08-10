@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page for an E-commerce Site </title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fefefe;
+        }
+        header {
+            background-color: #d38cda;
+            color: white;
+            padding: 20px 40px;
+            text-align: center;
+        }
+        nav {
+            background-color: #753377;
+            padding: 10px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .product {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .product h3 {
+            margin: 10px 0;
+            color: #d38cda;
+        }
+        .product p {
+            color: #555;
+        }
+        footer {
+            background-color: #d38cda;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>BTS Merchandise</h1>
+        <p>Your Official BTS Store for Premium Merch!</p>
+    </header>
+    <nav>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Categories</a>
+            <a href="#">Contact</a>
+            <a href="#">About</a>
+        </div>
+        <div>
+            <a href="#">Login</a>
+            <a href="#">Cart 🛒</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1>Discover the New BTS Collection</h1>
+    </section>
+    <section class="products">
+        <div class="product">
+            <img src="t-shirt.webp" alt="BTS T-Shirt">
+            <h3>BTS Logo T-Shirt</h3>
+            <p>₹899 | <mark>20% Off</mark></p>
+        </div>
+        <div class="product">
+            <img src="hoodie.webp" alt="BTS Hoodie">
+            <h3>Army Hoodie</h3>
+            <p>₹1499 | <mark>Limited Stock</mark></p>
+        </div>
+        <div class="product">
+            <img src="poster.webp" alt="BTS Poster">
+            <h3>BTS Wall Poster</h3>
+            <p>₹299 | <mark>Buy 1 Get 1</mark></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 BTS Merchandise | All rights reserved | Follow us on Instagram & Twitter</p>
+    </footer>
+</body>
+
+</html>

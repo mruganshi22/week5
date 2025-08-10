@@ -1,0 +1,14 @@
+
+.profile-card{
+    background-color: #e79908;
+    width: 200px;
+    height: 150px;
+    padding: 20px;
+    text-align: center;
+}
+.profile-detail{
+    background-color: #f7e32e;
+    padding: 15px;
+    border-radius: 10px;
+    text-transform: capitalize;
+}

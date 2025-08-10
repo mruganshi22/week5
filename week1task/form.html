@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            padding: 40px;
+        }
+        form {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 400px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        button{
+            background-color: #007BFF;
+        }
+        button:hover{
+            background-color: #0056b3;
+        }
+
+    </style>
+</head>
+<body>
+    <form>
+        <label for="Name">Full Name:</label>
+        <input type="text" placeholder="enter your name"><br><hr>
+        <label for="Email">Email:</label>
+        <input type="text" placeholder="enter your Email"><br><hr>
+        <label for="Password">Password:</label>
+        <input type="number" placeholder="enter your Password"><br><hr>
+        <label for="Gender">Gender:</label>
+        <input type="radio" name="option" value="Male">Male
+        <input type="radio" name="option" value="Female">Female
+        <input type="radio" name="option" value="Other">Other<br><hr>
+        <label for="Interest">Interest:</label>
+        <input type="checkbox" name="option1" value="Reading">Reading
+        <input type="checkbox" name="option2" value="Dancing">Dancing
+        <input type="checkbox" name="option3" value="Cooking">Cooking
+        <input type="checkbox" name="option4" value="Studing">Studing<br><hr>
+        <label for="feedback">Feedback:</label>
+        <input type="textarea" placeholder="feedback"><br><hr>
+        <label for="city">City:</label>
+        <select name="city">
+            <option value="Mumbai">Mumbai</option>
+            <option value="Pune">Pune</option>
+            <option value="Nagpue">Nagpur</option>
+            <option value="Nashik">Nashik</option>
+        </select><br><hr>
+        <button>Submit</button>
+        </form>
+
+</body>
+</html>
